@@ -1,0 +1,36 @@
+[2025-10-03 10:30:37] Début de la récupération des données BRVM...
+[2025-10-03 10:30:37] Tentative avec curl...
+[2025-10-03 10:30:39] Succès avec curl !
+[2025-10-03 10:30:39] HTML récupéré, taille: 57518 caractères
+[2025-10-03 10:30:39] Élément #block-system-main trouvé : section
+[2025-10-03 10:30:39] Tableau trouvé dans #block-system-main
+[2025-10-03 10:30:39] Classes du tableau: table table-hover table-striped sticky-enabled
+[2025-10-03 10:30:39] Nombre d'en-têtes: 7
+[2025-10-03 10:30:39] Lignes de données extraites: 47
+[2025-10-03 10:30:39] Exemple première ligne: {"Symbole":"ABJC","Nom":"SERVAIR ABIDJAN COTE D'IVOIRE","Volume":80,"Cours veille (FCFA)":1820,"Cours Ouverture (FCFA)":1820,"Cours Clôture (FCFA)":1820,"Variation (%)":0}
+[2025-10-03 10:30:39] Données sauvegardées: 47 enregistrements à 2025-10-03 10:30:39
+[2025-10-03 10:30:39] Récupération terminée avec succès !
+[2025-10-03 10:54:50] Début de la récupération des données BRVM...
+[2025-10-03 10:54:50] Tentative avec curl...
+[2025-10-03 10:54:52] Succès avec curl !
+[2025-10-03 10:54:52] HTML récupéré, taille: 57525 caractères
+[2025-10-03 10:54:52] Élément #block-system-main trouvé : section
+[2025-10-03 10:54:52] Tableau trouvé dans #block-system-main
+[2025-10-03 10:54:52] Classes du tableau: table table-hover table-striped sticky-enabled
+[2025-10-03 10:54:52] Nombre d'en-têtes: 7
+[2025-10-03 10:54:52] Lignes de données extraites: 47
+[2025-10-03 10:54:52] Exemple première ligne: {"Symbole":"ABJC","Nom":"SERVAIR ABIDJAN COTE D'IVOIRE","Volume":80,"Cours veille (FCFA)":1820,"Cours Ouverture (FCFA)":1820,"Cours Clôture (FCFA)":1820,"Variation (%)":0}
+[2025-10-03 10:54:52] Données sauvegardées: 47 enregistrements à 2025-10-03 10:54:52
+[2025-10-03 10:54:52] Récupération terminée avec succès !
+[2025-10-03 16:19:41] Début de la récupération des données BRVM...
+[2025-10-03 16:19:41] Tentative avec curl...
+[2025-10-03 16:19:43] Succès avec curl !
+[2025-10-03 16:19:43] HTML récupéré, taille: 57408 caractères
+[2025-10-03 16:19:43] Élément #block-system-main trouvé : section
+[2025-10-03 16:19:43] Tableau trouvé dans #block-system-main
+[2025-10-03 16:19:43] Classes du tableau: table table-hover table-striped sticky-enabled
+[2025-10-03 16:19:43] Nombre d'en-têtes: 7
+[2025-10-03 16:19:43] Lignes de données extraites: 47
+[2025-10-03 16:19:43] Exemple première ligne: {"Symbole":"ABJC","Nom":"SERVAIR ABIDJAN COTE D'IVOIRE","Volume":180,"Cours veille (FCFA)":1820,"Cours Ouverture (FCFA)":1820,"Cours Clôture (FCFA)":1810,"Variation (%)":-0.55}
+[2025-10-03 16:19:43] Données sauvegardées: 47 enregistrements à 2025-10-03 16:19:43
+[2025-10-03 16:19:43] Récupération terminée avec succès !

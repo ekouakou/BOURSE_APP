@@ -1,0 +1,438 @@
+{
+    "timestamp": "2025-10-03 16:19:43",
+    "data": [
+        {
+            "Symbole": "ABJC",
+            "Nom": "SERVAIR ABIDJAN COTE D'IVOIRE",
+            "Volume": 180,
+            "Cours veille (FCFA)": 1820,
+            "Cours Ouverture (FCFA)": 1820,
+            "Cours Clôture (FCFA)": 1810,
+            "Variation (%)": -0.55
+        },
+        {
+            "Symbole": "BICB",
+            "Nom": "BANQUE INTERNATIONALE POUR L’INDUSTRIE ET LE COMMERCE DU BENIN",
+            "Volume": 3566,
+            "Cours veille (FCFA)": 5180,
+            "Cours Ouverture (FCFA)": 5100,
+            "Cours Clôture (FCFA)": 5190,
+            "Variation (%)": 3.28
+        },
+        {
+            "Symbole": "BICC",
+            "Nom": "BICI COTE D'IVOIRE",
+            "Volume": 1100,
+            "Cours veille (FCFA)": 17150,
+            "Cours Ouverture (FCFA)": 17255,
+            "Cours Clôture (FCFA)": 17285,
+            "Variation (%)": 0.79
+        },
+        {
+            "Symbole": "BNBC",
+            "Nom": "BERNABE COTE D'IVOIRE",
+            "Volume": 2026,
+            "Cours veille (FCFA)": 1900,
+            "Cours Ouverture (FCFA)": 1900,
+            "Cours Clôture (FCFA)": 1935,
+            "Variation (%)": 7.5
+        },
+        {
+            "Symbole": "BOAB",
+            "Nom": "BANK OF AFRICA BENIN",
+            "Volume": 2046,
+            "Cours veille (FCFA)": 5100,
+            "Cours Ouverture (FCFA)": 5100,
+            "Cours Clôture (FCFA)": 5100,
+            "Variation (%)": 0
+        },
+        {
+            "Symbole": "BOABF",
+            "Nom": "BANK OF AFRICA BURKINA FASO",
+            "Volume": 1317,
+            "Cours veille (FCFA)": 3895,
+            "Cours Ouverture (FCFA)": 3800,
+            "Cours Clôture (FCFA)": 3875,
+            "Variation (%)": -0.51
+        },
+        {
+            "Symbole": "BOAC",
+            "Nom": "BANK OF AFRICA COTE D'IVOIRE",
+            "Volume": 6116,
+            "Cours veille (FCFA)": 7400,
+            "Cours Ouverture (FCFA)": 7400,
+            "Cours Clôture (FCFA)": 7480,
+            "Variation (%)": 1.08
+        },
+        {
+            "Symbole": "BOAM",
+            "Nom": "BANK OF AFRICA MALI",
+            "Volume": 5782,
+            "Cours veille (FCFA)": 4345,
+            "Cours Ouverture (FCFA)": 4350,
+            "Cours Clôture (FCFA)": 4295,
+            "Variation (%)": -1.15
+        },
+        {
+            "Symbole": "BOAN",
+            "Nom": "BANK OF AFRICA NIGER",
+            "Volume": 6381,
+            "Cours veille (FCFA)": 2500,
+            "Cours Ouverture (FCFA)": 2460,
+            "Cours Clôture (FCFA)": 2480,
+            "Variation (%)": -0.8
+        },
+        {
+            "Symbole": "BOAS",
+            "Nom": "BANK OF AFRICA SENEGAL",
+            "Volume": 3853,
+            "Cours veille (FCFA)": 5500,
+            "Cours Ouverture (FCFA)": 5570,
+            "Cours Clôture (FCFA)": 5570,
+            "Variation (%)": 1.27
+        },
+        {
+            "Symbole": "CABC",
+            "Nom": "SICABLE COTE D'IVOIRE",
+            "Volume": 952,
+            "Cours veille (FCFA)": 1495,
+            "Cours Ouverture (FCFA)": 1495,
+            "Cours Clôture (FCFA)": 1500,
+            "Variation (%)": 0.33
+        },
+        {
+            "Symbole": "CBIBF",
+            "Nom": "CORIS BANK INTERNATIONAL BURKINA FASO",
+            "Volume": 472,
+            "Cours veille (FCFA)": 9800,
+            "Cours Ouverture (FCFA)": 9870,
+            "Cours Clôture (FCFA)": 9845,
+            "Variation (%)": 0.46
+        },
+        {
+            "Symbole": "CFAC",
+            "Nom": "CFAO MOTORS COTE D'IVOIRE",
+            "Volume": 42129,
+            "Cours veille (FCFA)": 1315,
+            "Cours Ouverture (FCFA)": 1315,
+            "Cours Clôture (FCFA)": 1315,
+            "Variation (%)": 7.35
+        },
+        {
+            "Symbole": "CIEC",
+            "Nom": "CIE COTE D'IVOIRE",
+            "Volume": 1392,
+            "Cours veille (FCFA)": 2350,
+            "Cours Ouverture (FCFA)": 2350,
+            "Cours Clôture (FCFA)": 2350,
+            "Variation (%)": 0
+        },
+        {
+            "Symbole": "ECOC",
+            "Nom": "ECOBANK COTE D'IVOIRE",
+            "Volume": 724,
+            "Cours veille (FCFA)": 12710,
+            "Cours Ouverture (FCFA)": 13200,
+            "Cours Clôture (FCFA)": 12710,
+            "Variation (%)": -2.23
+        },
+        {
+            "Symbole": "ETIT",
+            "Nom": "Ecobank Transnational Incorporated TOGO",
+            "Volume": 2046220,
+            "Cours veille (FCFA)": 18,
+            "Cours Ouverture (FCFA)": 18,
+            "Cours Clôture (FCFA)": 18,
+            "Variation (%)": 0
+        },
+        {
+            "Symbole": "FTSC",
+            "Nom": "FILTISAC COTE D'IVOIRE",
+            "Volume": 9038,
+            "Cours veille (FCFA)": 3120,
+            "Cours Ouverture (FCFA)": 3120,
+            "Cours Clôture (FCFA)": 3120,
+            "Variation (%)": 7.4
+        },
+        {
+            "Symbole": "LNBB",
+            "Nom": "LOTERIE NATIONALE DU BENIN",
+            "Volume": 1019,
+            "Cours veille (FCFA)": 3900,
+            "Cours Ouverture (FCFA)": 3700,
+            "Cours Clôture (FCFA)": 3900,
+            "Variation (%)": 5.41
+        },
+        {
+            "Symbole": "NEIC",
+            "Nom": "NEI-CEDA COTE D'IVOIRE",
+            "Volume": 207,
+            "Cours veille (FCFA)": 685,
+            "Cours Ouverture (FCFA)": 690,
+            "Cours Clôture (FCFA)": 685,
+            "Variation (%)": 0
+        },
+        {
+            "Symbole": "NSBC",
+            "Nom": "NSIA BANQUE COTE D'IVOIRE",
+            "Volume": 845,
+            "Cours veille (FCFA)": 11215,
+            "Cours Ouverture (FCFA)": 11205,
+            "Cours Clôture (FCFA)": 11205,
+            "Variation (%)": -0.09
+        },
+        {
+            "Symbole": "NTLC",
+            "Nom": "NESTLE COTE D'IVOIRE",
+            "Volume": 530,
+            "Cours veille (FCFA)": 13000,
+            "Cours Ouverture (FCFA)": 13000,
+            "Cours Clôture (FCFA)": 13050,
+            "Variation (%)": 0.38
+        },
+        {
+            "Symbole": "ONTBF",
+            "Nom": "ONATEL BURKINA FASO",
+            "Volume": 3423,
+            "Cours veille (FCFA)": 2390,
+            "Cours Ouverture (FCFA)": 2390,
+            "Cours Clôture (FCFA)": 2370,
+            "Variation (%)": -0.84
+        },
+        {
+            "Symbole": "ORAC",
+            "Nom": "ORANGE COTE D'IVOIRE",
+            "Volume": 663,
+            "Cours veille (FCFA)": 14305,
+            "Cours Ouverture (FCFA)": 14800,
+            "Cours Clôture (FCFA)": 14305,
+            "Variation (%)": -3.34
+        },
+        {
+            "Symbole": "ORGT",
+            "Nom": "ORAGROUP TOGO",
+            "Volume": 19303,
+            "Cours veille (FCFA)": 2510,
+            "Cours Ouverture (FCFA)": 2715,
+            "Cours Clôture (FCFA)": 2510,
+            "Variation (%)": -7.38
+        },
+        {
+            "Symbole": "PALC",
+            "Nom": "PALM COTE D'IVOIRE",
+            "Volume": 24719,
+            "Cours veille (FCFA)": 9200,
+            "Cours Ouverture (FCFA)": 9195,
+            "Cours Clôture (FCFA)": 9200,
+            "Variation (%)": 0
+        },
+        {
+            "Symbole": "PRSC",
+            "Nom": "TRACTAFRIC MOTORS COTE D'IVOIRE",
+            "Volume": 413,
+            "Cours veille (FCFA)": 2905,
+            "Cours Ouverture (FCFA)": 2905,
+            "Cours Clôture (FCFA)": 2905,
+            "Variation (%)": 7.39
+        },
+        {
+            "Symbole": "SAFC",
+            "Nom": "SAFCA COTE D'IVOIRE",
+            "Volume": 7838,
+            "Cours veille (FCFA)": 1500,
+            "Cours Ouverture (FCFA)": 1500,
+            "Cours Clôture (FCFA)": 1525,
+            "Variation (%)": 1.67
+        },
+        {
+            "Symbole": "SCRC",
+            "Nom": "SUCRIVOIRE COTE D'IVOIRE",
+            "Volume": 3397,
+            "Cours veille (FCFA)": 1250,
+            "Cours Ouverture (FCFA)": 1200,
+            "Cours Clôture (FCFA)": 1260,
+            "Variation (%)": 6.78
+        },
+        {
+            "Symbole": "SDCC",
+            "Nom": "SODE COTE D'IVOIRE",
+            "Volume": 540,
+            "Cours veille (FCFA)": 5850,
+            "Cours Ouverture (FCFA)": 5855,
+            "Cours Clôture (FCFA)": 5855,
+            "Variation (%)": 0.09
+        },
+        {
+            "Symbole": "SDSC",
+            "Nom": "AFRICA GLOBAL LOGISTICS COTE D'IVOIRE",
+            "Volume": 4910,
+            "Cours veille (FCFA)": 1470,
+            "Cours Ouverture (FCFA)": 1480,
+            "Cours Clôture (FCFA)": 1455,
+            "Variation (%)": -1.02
+        },
+        {
+            "Symbole": "SEMC",
+            "Nom": "EVIOSYS PACKAGING SIEM COTE D'IVOIRE",
+            "Volume": "0",
+            "Cours veille (FCFA)": 700,
+            "Cours Ouverture (FCFA)": "0",
+            "Cours Clôture (FCFA)": 700,
+            "Variation (%)": 0
+        },
+        {
+            "Symbole": "SGBC",
+            "Nom": "SOCIETE GENERALE COTE D'IVOIRE",
+            "Volume": 1611,
+            "Cours veille (FCFA)": 27000,
+            "Cours Ouverture (FCFA)": 27600,
+            "Cours Clôture (FCFA)": 27000,
+            "Variation (%)": 1.89
+        },
+        {
+            "Symbole": "SHEC",
+            "Nom": "VIVO ENERGY COTE D'IVOIRE",
+            "Volume": 3086,
+            "Cours veille (FCFA)": 1245,
+            "Cours Ouverture (FCFA)": 1250,
+            "Cours Clôture (FCFA)": 1245,
+            "Variation (%)": 0
+        },
+        {
+            "Symbole": "SIBC",
+            "Nom": "SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE",
+            "Volume": 6548,
+            "Cours veille (FCFA)": 5450,
+            "Cours Ouverture (FCFA)": 5500,
+            "Cours Clôture (FCFA)": 5455,
+            "Variation (%)": 0.09
+        },
+        {
+            "Symbole": "SICC",
+            "Nom": "SICOR COTE D'IVOIRE",
+            "Volume": 10,
+            "Cours veille (FCFA)": 3480,
+            "Cours Ouverture (FCFA)": 3480,
+            "Cours Clôture (FCFA)": 3480,
+            "Variation (%)": 0
+        },
+        {
+            "Symbole": "SIVC",
+            "Nom": "AIR LIQUIDE COTE D'IVOIRE",
+            "Volume": 8884,
+            "Cours veille (FCFA)": 625,
+            "Cours Ouverture (FCFA)": 625,
+            "Cours Clôture (FCFA)": 630,
+            "Variation (%)": 0
+        },
+        {
+            "Symbole": "SLBC",
+            "Nom": "SOLIBRA COTE D'IVOIRE",
+            "Volume": 52,
+            "Cours veille (FCFA)": 17505,
+            "Cours Ouverture (FCFA)": 17800,
+            "Cours Clôture (FCFA)": 17800,
+            "Variation (%)": 1.69
+        },
+        {
+            "Symbole": "SMBC",
+            "Nom": "SMB COTE D'IVOIRE",
+            "Volume": 423,
+            "Cours veille (FCFA)": 9475,
+            "Cours Ouverture (FCFA)": 9450,
+            "Cours Clôture (FCFA)": 9600,
+            "Variation (%)": 1.32
+        },
+        {
+            "Symbole": "SNTS",
+            "Nom": "SONATEL SENEGAL",
+            "Volume": 1664,
+            "Cours veille (FCFA)": 25895,
+            "Cours Ouverture (FCFA)": 25890,
+            "Cours Clôture (FCFA)": 25895,
+            "Variation (%)": 0
+        },
+        {
+            "Symbole": "SOGC",
+            "Nom": "SOGB COTE D'IVOIRE",
+            "Volume": 2411,
+            "Cours veille (FCFA)": 8500,
+            "Cours Ouverture (FCFA)": 8500,
+            "Cours Clôture (FCFA)": 8400,
+            "Variation (%)": -1.18
+        },
+        {
+            "Symbole": "SPHC",
+            "Nom": "SAPH COTE D'IVOIRE",
+            "Volume": 2138,
+            "Cours veille (FCFA)": 7995,
+            "Cours Ouverture (FCFA)": 7895,
+            "Cours Clôture (FCFA)": 7990,
+            "Variation (%)": -0.06
+        },
+        {
+            "Symbole": "STAC",
+            "Nom": "SETAO COTE D'IVOIRE",
+            "Volume": 2802,
+            "Cours veille (FCFA)": 1025,
+            "Cours Ouverture (FCFA)": 1000,
+            "Cours Clôture (FCFA)": 1025,
+            "Variation (%)": 2.5
+        },
+        {
+            "Symbole": "STBC",
+            "Nom": "SITAB COTE D'IVOIRE",
+            "Volume": 376,
+            "Cours veille (FCFA)": 19195,
+            "Cours Ouverture (FCFA)": 19195,
+            "Cours Clôture (FCFA)": 19190,
+            "Variation (%)": -0.03
+        },
+        {
+            "Symbole": "TTLC",
+            "Nom": "TOTALENERGIES MARKETING COTE D'IVOIRE",
+            "Volume": 6717,
+            "Cours veille (FCFA)": 2425,
+            "Cours Ouverture (FCFA)": 2390,
+            "Cours Clôture (FCFA)": 2445,
+            "Variation (%)": 0.82
+        },
+        {
+            "Symbole": "TTLS",
+            "Nom": "TOTALENERGIES MARKETING SENEGAL",
+            "Volume": 916,
+            "Cours veille (FCFA)": 2465,
+            "Cours Ouverture (FCFA)": 2465,
+            "Cours Clôture (FCFA)": 2465,
+            "Variation (%)": 0
+        },
+        {
+            "Symbole": "UNLC",
+            "Nom": "UNILEVER COTE D'IVOIRE",
+            "Volume": "0",
+            "Cours veille (FCFA)": 18505,
+            "Cours Ouverture (FCFA)": "0",
+            "Cours Clôture (FCFA)": 18505,
+            "Variation (%)": 0
+        },
+        {
+            "Symbole": "UNXC",
+            "Nom": "UNIWAX COTE D'IVOIRE",
+            "Volume": 16674,
+            "Cours veille (FCFA)": 1320,
+            "Cours Ouverture (FCFA)": 1270,
+            "Cours Clôture (FCFA)": 1345,
+            "Variation (%)": 6.75
+        }
+    ],
+    "total_records": 47,
+    "sample_record": {
+        "Symbole": "ABJC",
+        "Nom": "SERVAIR ABIDJAN COTE D'IVOIRE",
+        "Volume": 180,
+        "Cours veille (FCFA)": 1820,
+        "Cours Ouverture (FCFA)": 1820,
+        "Cours Clôture (FCFA)": 1810,
+        "Variation (%)": -0.55
+    }
+}
